@@ -1,0 +1,11 @@
+# ignore everything
+*
+
+# Re-include all directories so Git can traverse into them
+!*/
+
+# Re-include all .html files
+!*.html
+
+# (Optional) Re-include the .gitignore file itself
+!.gitignore
